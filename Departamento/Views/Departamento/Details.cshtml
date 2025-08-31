@@ -1,0 +1,24 @@
+﻿@model Departamento
+@{
+    ViewData["Title"] = "Detalhes do Departamento";
+}
+
+<h1>Detalhes</h1>
+<hr />
+<dl class="row">
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.DepartamentoID)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.DepartamentoID)</dd>
+
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Nome)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Nome)</dd>
+
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Responsavel)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Responsavel)</dd>
+
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Ramal)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Ramal)</dd>
+</dl>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.DepartamentoID">Editar</a> |
+    <a asp-action="Index">Voltar à Lista</a>
+</div>
